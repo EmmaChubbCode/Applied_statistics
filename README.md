@@ -18,9 +18,13 @@ cd Applied_statistics
 ### Install dependencies:
 ```bash
 pip install -r requirements.txt
-
+```
+### Run notebook
+```bash
+jupyter notebook problems.ipynb.
 ```
 ## Key Findings
+The distribution of the overall data is not normal but bi-modal. Petal length and width were strongly correlated across the whole dataset (r=0.96) but more weakly within certain species, specially Setosa. ANOVA results suggest species differ significantly from one another in their mean petal lengths and mean petal widths, with the biggest differences between setosa and virginica.
 
 ## References
 R. A. Fisher (1936a). "The use of multiple measurements in taxonomic problems". Annals of Eugenics. 7 (2): 179–188. doi:10.1111/j.1469-1809.1936.tb02137.x. hdl:2440/15227.
